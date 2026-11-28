@@ -3,6 +3,51 @@
 All notable additions to this living survey are documented here. Versions are
 date-based (`YYYY.MM`).
 
+## 2026.11
+
+Adds **20 new papers** (mostly May–November 2026, plus two 2024 papers that
+were missed earlier), bringing the database from 118 to **138** references.
+Papers known to be under review are held back until a decision is published;
+they will be considered in the next release.
+
+### Added
+
+| Section | # Additions |
+|---------|:--:|
+| Enhancing other MAPF solvers (OQ 5,6) | 3 |
+| Learning-based Policies - Decentralized (OQ 7–12) | 11 |
+| Learning-based Policies - Centralized (OQ 7–12) | 2 |
+| Simulation Environments and Testbeds | 2 |
+| LLM-driven Algorithm Design *(new)* | 1 |
+| Surveys & Benchmarks | 1 |
+
+### New sections
+- **LLM-driven Algorithm Design**: LLMs (e.g., coding agents) that design,
+  search or tune MAPF algorithms.
+
+### Changed
+- Preprints updated to their publication venues:
+  Simulation-Informed Diffusion for Decentralized Multi-robot Motion Planning
+  (NeurIPS 2026), Advancing Learnable MAPF Solvers with Active Fine-Tuning
+  (IROS 2025), MAPF-World (RAL 2026), Should I Replan? (ICRA 2026).
+- Venue labels unified: `RA-L` → `RAL`.
+- README tables and `references.bib` sections are now ordered by publication
+  date, newest first, and the bib follows the README order.
+
+### Fixed
+- `references.bib`: ORION (RAL 2026), Decentralized MCTS / MATS-LP (AAAI 2024)
+  and Minigrid & Miniworld (NeurIPS 2023) were still listed as arXiv preprints;
+  MAPF-World author order corrected to the published version; the PRIMAL₂
+  title no longer prints a literal `$_2$`.
+- **SCRIMP**: venue corrected from AAMAS to IROS 2023, where the full paper
+  appeared (doi:10.1109/iros55552.2023.10342305).
+- **Graph Neural Networks for Decentralized Multi-Robot Path Planning**: year
+  corrected from 2019 (arXiv) to IROS 2020 (doi:10.1109/iros45743.2020.9341668).
+- **Flatland-rl**: code link moved from the unreachable AIcrowd GitLab to the
+  maintained repository (github.com/flatland-association/flatland-rl).
+- `CONTRIBUTING.md`: row format updated to the current README layout
+  (title, then a `[paper]` link under Links).
+
 ## 2026.06
 
 First catch-up release since the original survey 2024.04.
