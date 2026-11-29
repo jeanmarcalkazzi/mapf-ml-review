@@ -6,7 +6,8 @@ date-based (`YYYY.MM`).
 ## 2026.11
 
 Adds **20 new papers** (mostly May–November 2026, plus two 2024 papers that
-were missed earlier), bringing the database from 118 to **138** references.
+were missed earlier), bringing the database from 118 to **137** references (138 minus SPARC,
+removed because its preprint was withdrawn).
 Papers known to be under review are held back until a decision is published;
 they will be considered in the next release.
 
@@ -33,6 +34,10 @@ they will be considered in the next release.
 - Venue labels unified: `RA-L` → `RAL`.
 - README tables and `references.bib` sections are now ordered by publication
   date, newest first, and the bib follows the README order.
+
+### Removed
+- **SPARC** (arXiv 2603.02845): the preprint was withdrawn by its first author
+  for revision; it can come back once the revised version is posted.
 
 ### Fixed
 - `references.bib`: ORION (RAL 2026), Decentralized MCTS / MATS-LP (AAAI 2024)
