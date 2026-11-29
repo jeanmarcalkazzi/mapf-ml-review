@@ -17,12 +17,12 @@ Contributions of new papers, corrections, and link fixes are all welcome.
 3. **Add the row** in reverse-chronological order within its table:
 
    ```markdown
-   | Paper Title | VENUE | YYYY | [paper](https://www.semanticscholar.org/paper/<paper-id>) • [code](...) • [project](...) |
+   | Paper Title | VENUE | YYYY | [paper](https://www.semanticscholar.org/paper/<paper-id>) • [code](...) • [project](...) • [weights](...) • [dataset](...) |
    ```
 
    - **Paper link**: prefer the Semantic Scholar page (stable IDs); OpenReview for papers without an S2 entry.
    - **Venue**: use the acronym (AAAI, ICRA, RAL, ...); `arXiv` for preprints. Mark non-archival tracks (e.g., `AAAI Workshop`, `AAMAS Extended Abstract`). Update the venue when a preprint gets published.
-   - **Links**: full URLs including `https://`, separated by ` • `. Only include links that work.
+   - **Links**: full URLs including `https://`, separated by ` • `, in this order: `paper`, `code`, `project` (a page for this paper), `weights` (released checkpoints), `dataset` (released data); other labels such as `video` or `notebooks` go after them. Only include links that work, and only official ones: links the paper itself gives, or repositories and pages that name the paper and belong to its authors or their lab. Reimplementations by others, paper lists, and code of baselines the paper only uses do not count.
 4. **Add the BibTeX entry** to `references.bib`. Use the key format `FirstAuthorYYYYshortname` (e.g., Alkazzi2024mlmapf) under its relevant section, in the same order as the README table (newest first).
 
 ## Scope

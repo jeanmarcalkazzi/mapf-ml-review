@@ -35,11 +35,26 @@ they will be considered in the next release.
 - README tables and `references.bib` sections are now ordered by publication
   date, newest first, and the bib follows the README order.
 
+### Links
+Every paper was checked for officially released artifacts (links in the paper
+itself, the authors' repositories and pages, Hugging Face): **23 code
+repositories, 7 project pages, 12 model-weight releases and 3 datasets
+added**
+(e.g., GRACE, DyMAB, BALANCE, LC-MAPF, HiMAP, Robots as Tokens, Akule,
+MAPF-World, the CBS-ML and LNS-ML repositories). Code links now cover 83 of
+138 papers.
+- Rows list links in a fixed order: paper, code, project, weights, dataset,
+  then any other links.
+
 ### Removed
 - **SPARC** (arXiv 2603.02845): the preprint was withdrawn by its first author
   for revision; it can come back once the revised version is posted.
 
 ### Fixed
+- **Graph Neural Networks for Decentralized Multi-Robot Path Planning**: code
+  link pointed to the MAGAT repository; now proroklab/gnn_pathplanning.
+- **MAPF-GPT**: the weights link pointed to the dataset; now the model repository
+  (huggingface.co/aandreychuk/MAPF-GPT).
 - `references.bib`: ORION (RAL 2026), Decentralized MCTS / MATS-LP (AAAI 2024)
   and Minigrid & Miniworld (NeurIPS 2023) were still listed as arXiv preprints;
   MAPF-World author order corrected to the published version; the PRIMAL₂
