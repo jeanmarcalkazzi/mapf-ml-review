@@ -38,13 +38,20 @@ they will be considered in the next release.
 ### Links
 Every paper was checked for officially released artifacts (links in the paper
 itself, the authors' repositories and pages, Hugging Face): **23 code
-repositories, 7 project pages, 12 model-weight releases and 3 datasets
-added**
+repositories, 7 project pages, 12 model-weight releases, 3 datasets and 12
+videos added**
 (e.g., GRACE, DyMAB, BALANCE, LC-MAPF, HiMAP, Robots as Tokens, Akule,
 MAPF-World, the CBS-ML and LNS-ML repositories). Code links now cover 83 of
 138 papers.
+- New `talk` links to recorded presentations: **28 papers** now link to a talk,
+  given at the paper's conference (Underline for AAAI and AAMAS, the ICAPS and
+  DARS recordings) or uploaded by its authors. Three Underline recordings
+  previously filed as `video` are now labelled `talk`. Underline talk pages
+  also show the slides.
+- Slides (CTRMs, GGO) and posters (GGO, Discrete-Guided Diffusion)
+  added where the authors or the venue publish them.
 - Rows list links in a fixed order: paper, code, project, weights, dataset,
-  then any other links.
+  video, talk, slides, poster.
 
 ### Removed
 - **SPARC** (arXiv 2603.02845): the preprint was withdrawn by its first author
